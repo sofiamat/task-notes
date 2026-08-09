@@ -1,0 +1,36 @@
+{
+  "name": "task-notes",
+  "version": "1.0.0",
+  "description": "learning how to use localStorage and creating a task-note project",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sofiamat/task-notes.git"
+  },
+  "keywords": [
+    "notes",
+    "task",
+    "function",
+    "localStorage",
+    "project"
+  ],
+  "author": "Sofii sofia.mat@gmail.com",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sofiamat/task-notes/issues"
+  },
+  "homepage": "https://github.com/sofiamat/task-notes#readme",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.9",
+    "simple-notify": "^1.0.6"
+  }
+}
